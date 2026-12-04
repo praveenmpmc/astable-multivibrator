@@ -1,9 +1,6 @@
 # astable-multivibrator
 
-# DESIGN AND TESTING OF MONOSTABLE MULTIVIBRATOR AND ASTABLE MULTIVIBRATOR USING NE555 TIMER
-
-**EX.NO: 9**  
-**DATE:**
+# DESIGN AND TESTING OF  ASTABLE MULTIVIBRATOR USING NE555 TIMER
 
 ## AIM:
 
@@ -75,17 +72,12 @@ LOW-state duty cycle:
 
 $$D_L = \frac{R_B}{R_A+2R_B}\times100$$
 
-## MODEL GRAPH:
+## CIRCUIT DIAGRAM AND MODEL GRAPH:
 
-<!-- Insert Astable Multivibrator Model Graph Here -->
-
-## CIRCUIT DIAGRAM:
 <img width="855" height="972" alt="image" src="https://github.com/user-attachments/assets/a32181b5-79c5-49ff-87df-c6319ad22192" />
 
 
-### ASTABLE MULTIVIBRATOR:
 
-<!-- Insert Astable Multivibrator Circuit Diagram Here -->
 
 ## DESIGN:
 
