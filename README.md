@@ -1,4 +1,3 @@
-# astable-multivibrator
 
 # DESIGN AND TESTING OF  ASTABLE MULTIVIBRATOR USING NE555 TIMER
 
@@ -170,6 +169,8 @@ $$R_A=7.2k\Omega$$
 | Capacitor Waveform | | | | | |
 
 ---
+## PRACTICAL GRAPH :
+
 
 ## RESULT:
 Thus the Astable  multivibrator is designed using 555 Timer.
