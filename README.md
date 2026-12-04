@@ -80,6 +80,8 @@ $$D_L = \frac{R_B}{R_A+2R_B}\times100$$
 <!-- Insert Astable Multivibrator Model Graph Here -->
 
 ## CIRCUIT DIAGRAM:
+<img width="855" height="972" alt="image" src="https://github.com/user-attachments/assets/a32181b5-79c5-49ff-87df-c6319ad22192" />
+
 
 ### ASTABLE MULTIVIBRATOR:
 
